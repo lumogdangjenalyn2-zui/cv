@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Template</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f7f1e3;
+    padding:40px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:#fffdf8;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    overflow:hidden;
+}
+
+.header{
+    background:#d8c3a5;
+    color:#3d2b1f;
+    padding:30px;
+    text-align:center;
+}
+
+.header h1{
+    font-size:36px;
+}
+
+.header h3{
+    margin-top:10px;
+    font-weight:normal;
+}
+
+.content{
+    display:flex;
+}
+
+.left{
+    width:35%;
+    background:#f4e7d3;
+    padding:25px;
+}
+
+.right{
+    width:65%;
+    padding:25px;
+}
+
+h2{
+    color:#6b4f3b;
+    margin-bottom:10px;
+    border-bottom:2px solid #d8c3a5;
+    padding-bottom:5px;
+}
+
+.section{
+    margin-bottom:25px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    margin-bottom:15px;
+    border:1px solid #c7b299;
+    border-radius:6px;
+    background:#fff;
+}
+
+textarea{
+    resize:vertical;
+    height:100px;
+}
+
+button{
+    background:#8b6b4a;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#6b4f3b;
+}
+
+.resume{
+    display:none;
+}
+
+.info{
+    margin-bottom:10px;
+}
+
+ul{
+    margin-left:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="header">
+<h1 id="rname">Jenalyn</h1>
+<h3 id="rposition">Junior</h3>
+</div>
+
+<div class="content">
+
+<div class="left">
+
+<div class="section">
+<h2>Personal Information</h2>
+
+<input type="text" id="name" placeholder="Jenalyn Lumogdang">
+
+<input type="text" id="position" placeholder="Junior Frontend Developer">
+
+<input type="text" id="address" placeholder="San Andres">
+
+<input type="text" id="contact" placeholder="09929796001">
+
+<input type="email" id="email" placeholder="lumogdangjenalyn2@gmail.com">
+</div>
+
+<div class="section">
+<h2>Skills</h2>
+<textarea id="skills" placeholder="Basic knowledge about html"></textarea>
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="section">
+<h2>Education</h2>
+<textarea id="education"
+placeholder="Bachelor of Science In Information Technology 
+"></textarea>
+</div>
+
+<div class="section">
+<h2>Experience</h2>
+<textarea id="learning Coding"
+placeholder="Company Name
+Position
+Responsibilities..."></textarea>
+</div>
+
+<button onclick="generateResume()">Generate Resume</button>
+
+</div>
+
+</div>
+
+</div>
+
+<br><br>
+
+<div class="container resume" id="resume">
+
+<div class="header">
+<h1 id="showName"></h1>
+<h3 id="showPosition"></h3>
+</div>
+
+<div class="content">
+
+<div class="left">
+
+<div class="section">
+<h2>Contact</h2>
+
+<p class="info"><b>Address:</b></p>
+<p id="showAddress"></p>
+
+<br>
+
+<p class="info"><b>Phone:</b></p>
+<p id="showContact"></p>
+
+<br>
+
+<p class="info"><b>Email:</b></p>
+<p id="showEmail"></p>
+
+</div>
+
+<div class="section">
+<h2>Skills</h2>
+<ul id="showSkills"></ul>
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="section">
+<h2>Education</h2>
+<p id="showEducation"></p>
+</div>
+
+<div class="section">
+<h2>Experience</h2>
+<p id="showExperience"></p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function generateResume(){
+
+document.getElementById("resume").style.display="block";
+
+document.getElementById("showName").innerHTML=
+document.getElementById("name").value;
+
+
+let skills=document.getElementById("skills").value.split("\n");
+
+let output="";
+
+for(let i=0;i<skills.length;i++){
+
+if(skills[i].trim()!=""){
+
+output+="<li>"+skills[i]+"</li>";
+
+}
+
+}
+
+document.getElementById("showSkills").innerHTML=output;
+
+window.scrollTo({
+top:document.getElementById("resume").offsetTop,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
