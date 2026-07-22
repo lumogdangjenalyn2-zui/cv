@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Resume</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f2eb;
+    padding:40px;
+}
+
+.resume{
+    max-width:900px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:280px 1fr;
+    background:#ffffff;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.sidebar{
+    background:#f4ede1;
+    padding:30px;
+}
+
+.main{
+    padding:35px;
+}
+
+.profile{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.profile img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+}
+
+.profile h1{
+    margin-top:15px;
+    font-size:28px;
+    color:#5f4b32;
+}
+
+.profile p{
+    color:#777;
+}
+
+.section{
+    margin-bottom:25px;
+}
+
+.section h2{
+    color:#6b5539;
+    margin-bottom:10px;
+    border-bottom:2px solid #d8c7a4;
+    padding-bottom:6px;
+    font-size:18px;
+}
+
+.section ul{
+    list-style:none;
+}
+
+.section ul li{
+    margin-bottom:8px;
+    color:#555;
+}
+
+.job{
+    margin-bottom:20px;
+}
+
+.job h3{
+    color:#4d3c28;
+}
+
+.job span{
+    color:#999;
+    font-size:14px;
+}
+
+.job p{
+    margin-top:8px;
+    color:#555;
+    line-height:1.6;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    background:#e9dcc4;
+    color:#5a4631;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.contact p{
+    margin-bottom:10px;
+    color:#555;
+}
+
+@media(max-width:768px){
+.resume{
+grid-template-columns:1fr;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="resume">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <div class="profile">
+            <img src="https://via.placeholder.com/140" alt="Profile Photo">
+            <h1>Jenalyn Lumogdang</h1>
+            <p>Junior Frontend Developer</p>
+        </div>
+
+        <div class="section contact">
+            <h2>Contact</h2>
+            <p>📧 lumogdangjenalyn2@gmail.com</p>
+            <p>📱 +63 912 345 6789</p>
+            <p>📍 Philippines</p>
+            <p>🌐 www.portfolio.com</p>
+        </div>
+
+        <div class="section">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">PHP</div>
+                <div class="skill">MySQL</div>
+                <div class="skill">Bootstrap</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Bachelor of Science In Information Technology</strong></li>
+                <li>BSIT 3</li>
+               <li>2026 - 2027</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="section">
+            <h2>Profile</h2>
+            <p style="line-height:1.8;color:#555;">
+                Motivated and detail-oriented web developer with experience
+                in designing responsive websites and creating user-friendly
+                web applications. Passionate about clean design, problem-solving,
+                and continuous learning.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Work Experience</h2>
+
+            <div class="job">
+                <h3>Front-End Developer</h3>
+               
+                <p>
+                    Developed responsive websites using HTML, CSS, JavaScript,
+                    and Bootstrap while improving website performance and user experience.
+                </p>
+            </div>
+ 
+		
+      
+</div>
+
+</body>
+</html>
