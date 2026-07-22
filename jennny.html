@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Resume Template</title>
+<title>Professional Resume</title>
 
 <style>
 *{
@@ -14,252 +14,190 @@
 }
 
 body{
-    background:#f7f1e3;
+    background:#e8e8e8;
     padding:40px;
 }
 
-.container{
+.resume{
     max-width:900px;
     margin:auto;
     background:#fffdf8;
-    border-radius:12px;
     box-shadow:0 5px 20px rgba(0,0,0,.15);
+    border-radius:12px;
     overflow:hidden;
 }
 
+/* Header */
 .header{
-    background:#d8c3a5;
-    color:#3d2b1f;
-    padding:30px;
+    background:#F8F5E9;
     text-align:center;
+    padding:35px;
+    border-bottom:3px solid #d8c9a6;
 }
 
 .header h1{
     font-size:36px;
+    color:#4b3825;
+    letter-spacing:2px;
 }
 
 .header h3{
-    margin-top:10px;
+    color:#777;
+    margin-top:8px;
     font-weight:normal;
 }
 
-.content{
-    display:flex;
-}
-
-.left{
-    width:35%;
-    background:#f4e7d3;
-    padding:25px;
-}
-
-.right{
-    width:65%;
-    padding:25px;
-}
-
-h2{
-    color:#6b4f3b;
-    margin-bottom:10px;
-    border-bottom:2px solid #d8c3a5;
-    padding-bottom:5px;
-}
-
+/* Section */
 .section{
-    margin-bottom:25px;
+    padding:25px 35px;
 }
 
-input, textarea{
+.section-title{
+    background:#F8F5E9;
+    color:#4b3825;
+    padding:10px 15px;
+    font-size:20px;
+    font-weight:bold;
+    border-left:6px solid #b8985d;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+.info-table{
     width:100%;
-    padding:10px;
-    margin-top:8px;
-    margin-bottom:15px;
-    border:1px solid #c7b299;
-    border-radius:6px;
-    background:#fff;
+    border-collapse:collapse;
 }
 
-textarea{
-    resize:vertical;
-    height:100px;
-}
-
-button{
-    background:#8b6b4a;
-    color:white;
-    border:none;
-    padding:12px 25px;
-    border-radius:6px;
-    cursor:pointer;
+.info-table td{
+    padding:8px 0;
     font-size:16px;
 }
 
-button:hover{
-    background:#6b4f3b;
+.info-table td:first-child{
+    width:180px;
+    font-weight:bold;
+    color:#444;
 }
 
-.resume{
-    display:none;
-}
-
-.info{
-    margin-bottom:10px;
-}
-
-ul{
+.timeline{
     margin-left:20px;
 }
-</style>
-</head>
 
+.timeline li{
+    margin:8px 0;
+    line-height:1.6;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.skill{
+    background:#F8F5E9;
+    padding:10px;
+    border-radius:6px;
+    border-left:4px solid #b8985d;
+    font-weight:bold;
+}
+
+.footer{
+    text-align:center;
+    background:#F8F5E9;
+    padding:15px;
+    color:#666;
+    font-size:14px;
+}
+</style>
+
+</head>
 <body>
 
-<div class="container">
-<div class="header">
-<h1 id="rname">Jenalyn</h1>
-<h3 id="rposition">Junior</h3>
-</div>
+<div class="resume">
 
-<div class="content">
+    <!-- Header -->
+    <div class="header">
+        <h1>RESUME</h1>
+        
+    </div>
 
-<div class="left">
+    <!-- Personal Information -->
+    <div class="section">
+        <div class="section-title">Personal Information</div>
 
-<div class="section">
-<h2>Personal Information</h2>
+        <table class="info-table">
+            <tr>
+                <td>Name</td>
+                <td>Jenalyn Lumogdang</td>
+            </tr>
 
-<input type="text" id="name" placeholder="Jenalyn Lumogdang">
+            <tr>
+                <td>Position</td>
+                <td>Junior Frontend Developer</td>
+            </tr>
 
-<input type="text" id="position" placeholder="Junior Frontend Developer">
+            <tr>
+                <td>Email</td>
+                <td>lumogdangjenalyn2@gmail.com</td>
+            </tr>
 
-<input type="text" id="address" placeholder="San Andres">
+            <tr>
+                <td>Contact Number</td>
+                <td>+63 912 345 6789</td>
+            </tr>
 
-<input type="text" id="contact" placeholder="09929796001">
+            <tr>
+                <td>Province/ City</td>
+                <td>San Andres Pandan Antique</td>
+            </tr>
+        </table>
+    </div>
 
-<input type="email" id="email" placeholder="lumogdangjenalyn2@gmail.com">
-</div>
+    <!-- Education -->
+    <div class="section">
+        <div class="section-title">Education</div>
 
-<div class="section">
-<h2>Skills</h2>
-<textarea id="skills" placeholder="Basic knowledge about html"></textarea>
-</div>
+        <ul class="timeline">
+            <li>
+                <strong>Bachelor of Science in Information Technology</strong><br>
+                BSIT 3<br>
+                2026 - 2027
+            </li>
+        </ul>
+    </div>
 
-</div>
+    <!-- Experience -->
+    <div class="section">
+        <div class="section-title">Experience</div>
 
-<div class="right">
+        
+            <li>Developed responsive websites using HTML, CSS, and JavaScript.</li>
+            <li>Designed user-friendly web interfaces.</li>
+            <li>Collaborated with project teams.</li>
+            <li>Maintained databases and web applications.</li>
+            <li>Resolved software bugs and improved performance.</li>
+        </ul>
+    </div>
 
-<div class="section">
-<h2>Education</h2>
-<textarea id="education"
-placeholder="Bachelor of Science In Information Technology 
-"></textarea>
-</div>
+    <!-- Skills -->
+    <div class="section">
+        <div class="section-title">Skills</div>
 
-<div class="section">
-<h2>Experience</h2>
-<textarea id="learning Coding"
-placeholder="Company Name
-Position
-Responsibilities..."></textarea>
-</div>
+        <div class="skills">
+            <div class="skill">HTML5</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Leadership</div>
+            <div class="skill">Teamwork</div>
+        </div>
+    </div>
 
-<button onclick="generateResume()">Generate Resume</button>
-
-</div>
-
-</div>
-
-</div>
-
-<br><br>
-
-<div class="container resume" id="resume">
-
-<div class="header">
-<h1 id="showName"></h1>
-<h3 id="showPosition"></h3>
-</div>
-
-<div class="content">
-
-<div class="left">
-
-<div class="section">
-<h2>Contact</h2>
-
-<p class="info"><b>Address:</b></p>
-<p id="showAddress"></p>
-
-<br>
-
-<p class="info"><b>Phone:</b></p>
-<p id="showContact"></p>
-
-<br>
-
-<p class="info"><b>Email:</b></p>
-<p id="showEmail"></p>
+    <!-- Footer -->
+    <div class="footer">
+        Jenalyn Resume| 2026
+    </div>
 
 </div>
-
-<div class="section">
-<h2>Skills</h2>
-<ul id="showSkills"></ul>
-</div>
-
-</div>
-
-<div class="right">
-
-<div class="section">
-<h2>Education</h2>
-<p id="showEducation"></p>
-</div>
-
-<div class="section">
-<h2>Experience</h2>
-<p id="showExperience"></p>
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<script>
-
-function generateResume(){
-
-document.getElementById("resume").style.display="block";
-
-document.getElementById("showName").innerHTML=
-document.getElementById("name").value;
-
-
-let skills=document.getElementById("skills").value.split("\n");
-
-let output="";
-
-for(let i=0;i<skills.length;i++){
-
-if(skills[i].trim()!=""){
-
-output+="<li>"+skills[i]+"</li>";
-
-}
-
-}
-
-document.getElementById("showSkills").innerHTML=output;
-
-window.scrollTo({
-top:document.getElementById("resume").offsetTop,
-behavior:"smooth"
-});
-
-}
-
-</script>
 
 </body>
 </html>
